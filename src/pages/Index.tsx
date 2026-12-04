@@ -1,22 +1,16 @@
-
-import { Hero } from "@/components/Hero";
-import { Expertise } from "@/components/Expertise";
-import { Process } from "@/components/Process";
-import { CTA } from "@/components/CTA";
-import { Footer } from "@/components/Footer";
-import { ScrollProgress } from "@/components/ScrollProgress";
-
-const Index = () => {
-  return (
-    <main className="min-h-screen">
-      <ScrollProgress />
-      <Hero />
-      <Expertise />
-      <Process />
-      <CTA />
-      <Footer />
-    </main>
-  );
-};
+const Index = () => (
+  <main
+    style={{
+      minHeight: "100vh",
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "center",
+      backgroundColor: "#ffffff",
+      color: "#000000",
+    }}
+  >
+    <h1 style={{ fontSize: "2rem", fontWeight: 500 }}>Two Three Two</h1>
+  </main>
+);
 
 export default Index;
