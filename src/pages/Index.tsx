@@ -137,7 +137,7 @@ const Index = () => (
         </p>
         <p>
           You talk to the people doing the work. We keep projects small enough to ship quickly and
-          to keep improving after launch. We work with teams in New York, Toronto and Dubai.
+          to keep improving after launch.
         </p>
       </div>
     </Section>

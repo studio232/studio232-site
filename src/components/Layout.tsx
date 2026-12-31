@@ -37,7 +37,6 @@ export const Layout = ({ title, children }: { title: string; children: ReactNode
       <footer className="border-t border-neutral-200">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-6 py-8 text-sm text-neutral-600 md:flex-row md:items-center md:justify-between md:px-10">
           <p>© {new Date().getFullYear()} TwoThreeTwo LLC. All rights reserved.</p>
-          <p>New York · Toronto · Dubai</p>
           <div className="flex gap-6">
             <a href={`mailto:${EMAIL}`} className="transition-colors hover:text-neutral-950">
               {EMAIL}
