@@ -5,7 +5,6 @@ export const EMAIL = "abhi@studio232.co";
 
 const nav = [
   { href: "/#work", label: "Work" },
-  { href: "/#products", label: "Products" },
   { href: "/#studio", label: "Studio" },
   { href: "/#contact", label: "Contact" },
 ];

@@ -3,23 +3,28 @@ import { EMAIL, Layout } from "@/components/Layout";
 
 const services = [
   {
-    name: "AI voice assistants",
-    detail: "Every call answered, at any hour and in any language.",
+    name: "Get found",
+    detail:
+      "Generative engine optimization (GEO), so your business is the answer when people ask AI assistants and search engines.",
   },
   {
-    name: "Digital team members",
-    detail: "AI teammates that follow instructions, respond to feedback and never call in sick.",
+    name: "Never miss a customer",
+    detail: "AI voice assistants that answer every call, at any hour and in any language.",
   },
   {
-    name: "Workflow automation",
-    detail: "The repetitive work between your tools and your people, handled without anyone chasing it.",
+    name: "Free up your people",
+    detail: "We automate the repetitive work, so your team spends its time on customers and growth.",
+  },
+  {
+    name: "Do more with less",
+    detail: "Digital team members that take on the routine, so you can grow without growing headcount.",
   },
 ];
 
 const steps = [
   {
     name: "Understand",
-    detail: "We start with your goals, your bottlenecks, and where automation will actually pay off.",
+    detail: "We start with your goals, your bottlenecks, and where the biggest gains are.",
   },
   {
     name: "Build",
@@ -32,19 +37,6 @@ const steps = [
   {
     name: "Launch and improve",
     detail: "We train your team where needed, go live, and keep refining as your needs change.",
-  },
-];
-
-const products = [
-  {
-    name: "Fix the Shot",
-    detail: "A mobile app that makes everyday photos look the way you remember the moment.",
-    status: "In development · iOS",
-  },
-  {
-    name: "Voice Companion",
-    detail: "A phone line you can call to talk things through with a warm AI companion.",
-    status: "In development",
   },
 ];
 
@@ -95,12 +87,12 @@ const Index = () => (
     <section className="mx-auto max-w-6xl px-6 pb-20 pt-16 md:px-10 md:pb-28 md:pt-28">
       <p className="mb-6 text-sm text-neutral-500">Studio 232 · a software studio</p>
       <h1 className="max-w-5xl text-5xl font-bold leading-[1.02] tracking-tight md:text-8xl">
-        We automate the tedious work, and build what we think should exist.
+        We build software people enjoy using.
       </h1>
       <div className="mt-16 grid gap-10 md:mt-24 md:grid-cols-2 md:gap-16">
         <p className="text-xl leading-relaxed text-neutral-600">
-          <strong className="font-bold text-neutral-950">For businesses.</strong> We automate the
-          tedious work, so your team can do more with less.
+          <strong className="font-bold text-neutral-950">For businesses.</strong> We build the tools
+          that help you grow: get found, win more customers, and do more with the team you have.
         </p>
         <p className="text-xl leading-relaxed text-neutral-600">
           <strong className="font-bold text-neutral-950">For ourselves.</strong> We build and launch
@@ -109,16 +101,12 @@ const Index = () => (
       </div>
     </section>
 
-    <Section id="work" label="For businesses" heading="What we take off your plate.">
+    <Section id="work" label="For businesses" heading="Built to help you grow.">
       <Rows items={services} />
     </Section>
 
     <Section id="process" label="How we work" heading="Four steps, no surprises.">
       <Rows items={steps} />
-    </Section>
-
-    <Section id="products" label="For ourselves" heading="What we're building.">
-      <Rows items={products} />
     </Section>
 
     <Section id="studio" label="The studio" heading="Small on purpose.">
@@ -134,7 +122,7 @@ const Index = () => (
       </div>
     </Section>
 
-    <Section id="contact" label="Contact" heading="Tell us what's slowing you down.">
+    <Section id="contact" label="Contact" heading="Tell us where you want to grow.">
       <a
         href={`mailto:${EMAIL}`}
         className="break-all text-3xl font-medium tracking-tight underline decoration-neutral-300 underline-offset-8 transition-colors hover:decoration-neutral-950 md:text-5xl"
