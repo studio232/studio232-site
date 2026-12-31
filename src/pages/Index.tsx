@@ -124,8 +124,8 @@ const Index = () => (
     <Section id="studio" label="The studio" heading="Small on purpose.">
       <div className="grid gap-8 text-xl leading-relaxed text-neutral-600 md:grid-cols-2 md:gap-16">
         <p>
-          Studio 232 is an independent software studio. We spell it Two Three Two. We design, build
-          and run software, for clients and for ourselves.
+          Studio 232 is an independent software studio, operated by TwoThreeTwo LLC. We design,
+          build and run software, for clients and for ourselves.
         </p>
         <p>
           You talk to the people doing the work. We keep projects small enough to ship quickly and

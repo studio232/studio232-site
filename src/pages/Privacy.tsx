@@ -9,7 +9,8 @@ const Privacy = () => (
         <section>
           <h2 className="mb-3 text-2xl font-medium text-neutral-950">This website</h2>
           <p>
-            studio232.co is an informational website run by Studio 232. It has no accounts, no
+            studio232.co is an informational website run by TwoThreeTwo LLC, which operates as Studio
+            232. It has no accounts, no
             forms, no advertising and no analytics cookies.
           </p>
         </section>
