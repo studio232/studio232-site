@@ -40,6 +40,22 @@ const steps = [
   },
 ];
 
+const ourselves = [
+  {
+    name: "What we build",
+    detail: "Small, focused apps for everyday life. Each one does one thing and does it well.",
+  },
+  {
+    name: "Why we build",
+    detail: "Because we're curious, and because some things should exist and don't yet.",
+  },
+  {
+    name: "What it gives clients",
+    detail:
+      "Shipping our own products keeps us honest. What we learn from real users goes straight into the work we do for you.",
+  },
+];
+
 const Section = ({
   id,
   label,
@@ -107,6 +123,10 @@ const Index = () => (
 
     <Section id="process" label="How we work" heading="Four steps, no surprises.">
       <Rows items={steps} />
+    </Section>
+
+    <Section id="ourselves" label="For ourselves" heading="We build what we'd want to use.">
+      <Rows items={ourselves} />
     </Section>
 
     <Section id="studio" label="The studio" heading="Small on purpose.">
