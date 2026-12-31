@@ -101,7 +101,7 @@ const Rows = ({ items }: { items: { name: string; detail: string; status?: strin
 const Index = () => (
   <Layout title="Two Three Two">
     <section className="mx-auto max-w-6xl px-6 pb-20 pt-16 md:px-10 md:pb-28 md:pt-28">
-      <p className="mb-6 text-sm text-neutral-500">Studio 232 · a software studio</p>
+      <p className="mb-6 text-sm text-neutral-500">Two Three Two · a software studio</p>
       <h1 className="max-w-5xl text-5xl font-bold leading-[1.02] tracking-tight md:text-8xl">
         We build software people enjoy using.
       </h1>
@@ -132,7 +132,7 @@ const Index = () => (
     <Section id="studio" label="The studio" heading="Small on purpose.">
       <div className="grid gap-8 text-xl leading-relaxed text-neutral-600 md:grid-cols-2 md:gap-16">
         <p>
-          Studio 232 is an independent software studio, operated by TwoThreeTwo LLC. We design,
+          Two Three Two is an independent software studio, operated by TwoThreeTwo LLC. We design,
           build and run software, for clients and for ourselves.
         </p>
         <p>
